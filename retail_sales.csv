@@ -1,0 +1,9 @@
+OrderID,CustomerID,ProductCategory,SalesAmount,Region,OrderDate
+1,C101,Electronics,2000.0,South,2024-01-01
+2,C102,Electronics,,South,2024-01-02
+3,C103,Clothing,1500.0,North,2024-01-03
+4,C104,Electronics,,South,2024-01-04
+5,C105,Clothing,1200.0,East,2024-01-05
+6,C106,Electronics,2200.0,North,2024-01-06
+7,C107,Furniture,3000.0,West,2024-01-07
+8,C108,Electronics,,South,2024-01-08

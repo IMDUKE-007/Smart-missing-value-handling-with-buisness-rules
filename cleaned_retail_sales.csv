@@ -1,0 +1,9 @@
+OrderID,CustomerID,ProductCategory,SalesAmount,Region,OrderDate,Imputation_Method
+1,C101,Electronics,2000.0,South,2024-01-01,None
+2,C102,Electronics,2000.0,South,2024-01-02,Regional_Median
+3,C103,Clothing,1500.0,North,2024-01-03,None
+4,C104,Electronics,2000.0,South,2024-01-04,Regional_Median
+5,C105,Clothing,1200.0,East,2024-01-05,None
+6,C106,Electronics,2200.0,North,2024-01-06,None
+7,C107,Furniture,3000.0,West,2024-01-07,None
+8,C108,Electronics,2000.0,South,2024-01-08,Regional_Median
